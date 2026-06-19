@@ -1,0 +1,437 @@
+/* ============================================
+   Corinthians TI — Landing Page Stylesheet
+   Estilo: Preto e Branco (Corinthians)
+   Sem JavaScript. Puro CSS.
+   ============================================ */
+/* Reset básico */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #111111;
+  background-color: #ffffff;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+/* ============================================
+   HEADER / NAVEGAÇÃO
+   ============================================ */
+.header {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #ffffff;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #ffffff;
+  color: #000000;
+  font-weight: 900;
+  font-size: 1.5rem;
+  border-radius: 50%;
+}
+.logo-text {
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+.logo-text strong {
+  font-weight: 900;
+}
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+.nav a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  position: relative;
+  padding: 0.25rem 0;
+  transition: opacity 0.2s ease;
+}
+.nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+.nav a:hover::after {
+  width: 100%;
+}
+.nav a:hover {
+  opacity: 0.85;
+}
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 7rem 0 6rem;
+  text-align: center;
+  border-bottom: 1px solid #333333;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+  max-width: 800px;
+  margin: 0 auto;
+  letter-spacing: -0.5px;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #cccccc;
+  max-width: 600px;
+  margin: 1.5rem auto 0;
+}
+.hero-cta {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+/* ============================================
+   BOTÕES
+   ============================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 2px solid transparent;
+  letter-spacing: 0.3px;
+}
+.btn-primary {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+.btn-outline:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+.btn-large {
+  padding: 1rem 2.5rem;
+  font-size: 1.05rem;
+}
+/* ============================================
+   SEÇÃO SERVIÇOS
+   ============================================ */
+.servicos {
+  padding: 5rem 0;
+  background-color: #f8f8f8;
+}
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #000000;
+  letter-spacing: -0.5px;
+}
+.section-title.light {
+  color: #ffffff;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 2.5rem 2rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  border-color: #000000;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.card-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+}
+.card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #000000;
+}
+.card p {
+  font-size: 0.95rem;
+  color: #555555;
+  line-height: 1.6;
+}
+/* ============================================
+   SEÇÃO SOBRE
+   ============================================ */
+.sobre {
+  padding: 5rem 0;
+  background-color: #ffffff;
+}
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.sobre-texto p {
+  font-size: 1.05rem;
+  color: #444444;
+  margin-bottom: 1rem;
+}
+.sobre-lista {
+  list-style: none;
+  margin-top: 1.5rem;
+}
+.sobre-lista li {
+  padding: 0.5rem 0;
+  padding-left: 1.75rem;
+  position: relative;
+  font-size: 1rem;
+  color: #333333;
+}
+.sobre-lista li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  font-weight: 900;
+  color: #000000;
+}
+.sobre-imagem {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+.sobre-caixa {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.sobre-caixa:nth-child(3) {
+  grid-column: 1 / -1;
+}
+.sobre-numero {
+  font-size: 2.5rem;
+  font-weight: 900;
+  display: block;
+}
+.sobre-label {
+  font-size: 0.9rem;
+  color: #cccccc;
+  margin-top: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+/* ============================================
+   SEÇÃO CONTATO
+   ============================================ */
+.contato {
+  padding: 5rem 0;
+  background-color: #000000;
+  color: #ffffff;
+}
+.contato-caixa {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+.contato-texto {
+  font-size: 1.1rem;
+  color: #cccccc;
+  margin-bottom: 2rem;
+}
+.contato-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+.contato-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: #ffffff;
+  padding: 0.5rem;
+  transition: opacity 0.2s ease;
+}
+.contato-link:hover {
+  opacity: 0.7;
+}
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background-color: #111111;
+  color: #aaaaaa;
+  padding: 4rem 0 1.5rem;
+  border-top: 1px solid #333333;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer .logo {
+  margin-bottom: 1rem;
+}
+.footer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 320px;
+}
+.footer-links h4 {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+}
+.footer-links a {
+  display: block;
+  font-size: 0.9rem;
+  color: #aaaaaa;
+  padding: 0.4rem 0;
+  transition: color 0.2s ease;
+}
+.footer-links a:hover {
+  color: #ffffff;
+}
+.footer-bottom {
+  border-top: 1px solid #333333;
+  padding-top: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777777;
+}
+/* ============================================
+   RESPONSIVO
+   ============================================ */
+@media (max-width: 768px) {
+  .header .container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .hero {
+    padding: 4rem 0 3.5rem;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  .sobre-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .sobre-imagem {
+    grid-template-columns: 1fr;
+  }
+  .sobre-caixa:nth-child(3) {
+    grid-column: auto;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .section-title {
+    font-size: 1.7rem;
+  }
+  .nav {
+    gap: 1.25rem;
+  }
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+  .btn {
+    width: 100%;
+  }
+  .hero-cta {
+    flex-direction: column;
+  }
+  .sobre-numero {
+    font-size: 2rem;
+  }
+}
